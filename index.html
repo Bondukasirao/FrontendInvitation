@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+  <!-- Swiper Container -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <!-- Page 1 -->
+      <div class="swiper-slide page page1">
+        <div class="overlay"></div>
+        <div class="content">
+          <h2>We Invite You & Your Family</h2>
+          <p>To grace us with your precious presence & blessings</p>
+        </div>
+      </div>
+
+      <!-- Page 2 -->
+<div class="swiper-slide page page2">
+  <div class="overlay"></div>
+  <div class="content">
+    <h1 class="couple-names">
+      Sugatha Pradhan <br>
+      <span class="weds">weds</span> <br>
+      Atul Kashya
+    </h1>
+    <p class="families">Together with their families, invite you to celebrate their special day.</p>
+
+    <div class="event-details">
+      <p><strong>Date:</strong> 25th September 2025</p>
+      <p><strong>Time:</strong> 6:00 PM</p>
+      <p><strong>Venue:</strong> Grand Palace, Vijayawada</p>
+    </div>
+
+    <button class="rsvp-btn" onclick="showRSVP()">RSVP</button>
+  </div>
+</div>
+
+
+      <!-- Page 3 -->
+      <div class="swiper-slide page page3">
+        <div class="overlay"></div>
+        <div class="content">
+          <h2>Thank You for Coming!</h2>
+          <p>Your presence made our day memorable ❤️</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Swiper Controls -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: false,
+      pagination: { el: ".swiper-pagination", clickable: true },
+      navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+    });
+  </script>
+</body>
+</html>
